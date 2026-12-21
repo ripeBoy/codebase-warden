@@ -1,0 +1,38 @@
+# Dependencies and build output
+**/node_modules/
+**/dist/
+coverage/
+
+# Runtime state and evaluation output
+data/
+.eval-runs/
+artifacts/
+*.db
+*.db-shm
+*.db-wal
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+.coverage
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Logs and test output
+*.log
+test-results/
+playwright-report/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

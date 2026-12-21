@@ -1,0 +1,39 @@
+{
+  "name": "codebase-warden",
+  "version": "2.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "A governed codebase agent with policy-enforced tools, sandboxing, human approval, and an auditable execution ledger.",
+  "keywords": [
+    "agent",
+    "codebase",
+    "llm",
+    "hitl",
+    "sandbox",
+    "audit",
+    "pi"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run tests/unit",
+    "cli": "node --import tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "0.87.1",
+    "@earendil-works/pi-ai": "0.87.1",
+    "@earendil-works/pi-coding-agent": "0.87.1",
+    "commander": "14.0.0",
+    "typebox": "1.3.7",
+    "yaml": "2.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.4",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "4.1.9"
+  }
+}
